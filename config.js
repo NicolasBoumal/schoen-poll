@@ -24,13 +24,14 @@ export const colors = ["#4C72B0", "#55A868", "#8172B2", "#64B5CD", "#CCB974", "#
 export const presetButtons = [
     ['Yes', 'No'],
     ['True', 'False'],
-    ['Yes', 'No', 'Unsure'],
-    ['True', 'False', 'Unsure'],
+    ['Yes', 'No', '...?'],
+    ['True', 'False', '...?'],
     ['Oui', 'Non'],
     ['Vrai', 'Faux'],
     ['Oui', 'Non', '...?'],
     ['Vrai', 'Faux', '...?'],
-    ['A', 'B', 'C', 'D']
+    ['A', 'B', 'C', 'D'],
+    ['Bien', 'Bof', 'Mal', 'Pas fait']
 ];
 
 
